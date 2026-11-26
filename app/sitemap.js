@@ -620,5 +620,15 @@ export default function sitemap() {
             lastModified: '2026-11-16T06:24:08+00:00',
             priority: 1.00,
         },
+        {
+            url: 'https://www.mysinotruk.ae/blog/how-to-choose-the-right-cargo-bed-for-your-business-exploring-the-sinotruk-bolden-s6-commercial',
+            lastModified: '2026-11-25T06:24:08+00:00',
+            priority: 1.00,
+        },
+        {
+            url: 'https://www.mysinotruk.ae/ar/blog/how-to-choose-the-right-cargo-bed-for-your-business-exploring-the-sinotruk-bolden-s6-commercial',
+            lastModified: '2026-11-25T06:24:08+00:00',
+            priority: 1.00,
+        },
     ]
   }
