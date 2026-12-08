@@ -630,5 +630,15 @@ export default function sitemap() {
             lastModified: '2026-11-25T06:24:08+00:00',
             priority: 1.00,
         },
+        {
+            url: 'https://www.mysinotruk.ae/blog/bolden-differential-locks-explained-front-centre-and-rear-lock-for-sand-and-rocks',
+            lastModified: '2026-12-04T06:24:08+00:00',
+            priority: 1.00,
+        },
+        {
+            url: 'https://www.mysinotruk.ae/ar/blog/bolden-differential-locks-explained-front-centre-and-rear-lock-for-sand-and-rocks',
+            lastModified: '2026-12-04T06:24:08+00:00',
+            priority: 1.00,
+        },
     ]
   }
